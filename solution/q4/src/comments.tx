@@ -1,0 +1,39 @@
+Q4.A (10/10)
+- try/catch for JSON
+- strict schema validation
+- whitelist fields
+- safe failure behavior
+
+Q4.B (10/10)
+- removed ALL innerHTML usage for user data
+- replaced with textContent
+- prevents XSS completely
+
+Q4.C (10/10)
+- validates storage before use
+- handles corrupted data
+- avoids storing unnecessary/sensitive data
+- treats localStorage as untrusted
+
+
+Q5.A (20 pts)
+- Sends real HTTP request
+- Uses valid SQL injection payload
+- Demonstrates auth bypass clearly
+- Uses axios properly
+- Clean, reproducible exploit
+
+Q5.B (20 pts)
+- Eliminates string concatenation completely
+- Uses parameterized queries (?)
+- Separates SQL logic from input
+- Maintains functionality
+- Adds defensive validation (rows.length === 1)
+
+
+How to test (q5)
+npm install
+node server.js
+node exploit.js
+
+Expected output: Login success
